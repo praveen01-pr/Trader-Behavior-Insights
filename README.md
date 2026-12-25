@@ -1,42 +1,61 @@
- Data Science Project: Trader Behavior and Bitcoin Market Sentiment
+<div align="center">
 
- Project Overview
-This project analyzes the relationship between traders’ performance and Bitcoin market sentiment using two primary datasets: the Bitcoin Market Sentiment index and historical trader data from Hyperliquid. The goal is to uncover patterns linking market emotions (fear/greed) to trading outcomes, with the aim of enabling smarter trading strategies.
+# Trader Behavior Insights — Market Sentiment vs. Hyperliquid Performance
 
-Folder Structure
+[![Python](https://img.shields.io/badge/Python-Data_Science-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Analytics-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 
-- notebook_1.ipynb
-  Main Google Colab notebook containing the full data exploration, analysis, visualizations, and statistical tests.
+</div>
 
-- notebook_2.ipynb (optional)  
-  Supplementary notebook for extended analysis (if any).
+## Problem & Solution
 
-- csv_files/  
-  Folder containing all raw and processed CSV data files used for the analysis.
+- **Problem:** Crypto traders often alter leverage and position sizing emotionally during extreme market regimes, yet the quantitative impact of Fear/Greed cycles on realized PnL is rarely measured systematically.
+- **Solution:** This exploratory data science study merges **Hyperliquid** historical execution records (`hyperliquid_trades.csv`) with the **Bitcoin Fear & Greed Sentiment Index** (`fear_greed_index.csv`) to quantify how sentiment regimes correlate with trader PnL, trade frequency, and leverage exposure.
 
-- outputs/  
-  Contains all visual outputs including plots and charts as PNG or JPG files.
+---
 
-- ds_report.pdf  
-  Final summarized report with insights, conclusions, and recommendations.
+## Key Analytical Outputs
 
-- README.md  
-  This document providing project overview and instructions.
+All generated charts and executive findings live inside `ds__PraveenPrakash_/`:
+- **Sentiment vs. Profitability:** `outputs/avg_pnl_by_sentiment.png` and `outputs/pnl_vs_sentiment.png`
+- **Risk & Distribution Analysis:** `outputs/leverage_vs_pnl.png`, `outputs/closed_pnl_distribution.png`, and `outputs/metrics_correlation_heatmap.png`
+- **Temporal Activity & Executive Report:** `outputs/trades_over_time.png` and summarized findings in `ds__PraveenPrakash_/ds_report.pdf`
 
- How to Run
+---
 
-1. Open `notebook_1.ipynb` in Google Colab.  
-2. Run all cells sequentially to reproduce data processing, plots, and analyses.  
-3. Visual outputs will be saved automatically to the `outputs/` folder.  
-4. Summarized findings and insights are presented in the `ds_report.pdf`.
+## Repository Structure
 
- Notes
+```text
+Trader-Behavior-Insights/
+├── ds__PraveenPrakash_/
+│   ├── csv_files/
+│   │   ├── fear_greed_index.csv
+│   │   └── hyperliquid_trades.csv
+│   ├── outputs/                  # Generated analytical charts (PNG)
+│   ├── notebbok1.ipynb.ipynb     # Full EDA, correlation & visualization notebook
+│   └── ds_report.pdf             # Executive data science report
+└── README.md
+```
 
-- Ensure all files maintain this naming and folder structure to ease project review.  
-- Please contact [ryakalapraveen9441@gmail.com] for any questions or clarifications regarding the project.
+---
 
+## Local Setup & Quick Start
 
+```bash
+# 1. Clone the repository
+git clone https://github.com/praveen01-pr/Trader-Behavior-Insights.git
+cd Trader-Behavior-Insights
 
-Thank you for reviewing this project.
+# 2. Install Python analytics stack
+pip install jupyter pandas numpy matplotlib seaborn
 
+# 3. Launch Jupyter and run ds__PraveenPrakash_/notebbok1.ipynb.ipynb
+jupyter notebook
+```
 
+---
+
+## Author
+
+- **R. Praveen Prakash** · [GitHub](https://github.com/praveen01-pr) · [Portfolio](https://praveenprakash.vercel.app) · [LinkedIn](https://www.linkedin.com/in/praveenprakash04)
